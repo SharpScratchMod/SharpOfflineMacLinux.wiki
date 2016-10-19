@@ -3,9 +3,13 @@ We recommend using [this](https://sharpscratchmod.github.io/sharp-offline-downlo
 
 # Electron Downloads
 **OSX (Darwin) x64**: https://github.com/electron/electron/releases/download/v1.4.3/electron-v1.4.3-darwin-x64.zip
+
 **Linux ia32**: https://github.com/electron/electron/releases/download/v1.4.3/electron-v1.4.3-linux-ia32.zip
+
 **Linux x64**: https://github.com/electron/electron/releases/download/v1.4.3/electron-v1.4.3-linux-x64.zip
+
 **Windows ia32**: https://github.com/electron/electron/releases/download/v1.4.3/electron-v1.4.3-win32-ia32.zip
+
 **Windows x64**: https://github.com/electron/electron/releases/download/v1.4.3/electron-v1.4.3-win32-x64.zip
 
 # Installing
